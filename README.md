@@ -8,12 +8,11 @@ We build open-source AI trading agents for US stocks: a stock screener, a stock 
 
 [Website · 官网](https://zeeekh35k.github.io/ai-trading-agent/)　·　[Install](https://github.com/zeeekh35k/ai-trading-agent#install)　·　[Commands](https://github.com/zeeekh35k/ai-trading-agent#what-it-does)　·　[中文说明](https://github.com/zeeekh35k/ai-trading-agent/blob/main/README_zh.md)　·　[Issues](https://github.com/zeeekh35k/ai-trading-agent/issues)
 
-### Projects · 项目
+### Project · 项目
 
-| Project · 项目 | What it does · 能做什么 | Built on · 改编自 |
-| --- | --- | --- |
-| **[ai-trading-agent](https://github.com/zeeekh35k/ai-trading-agent)** | Screen, scan and pick US stocks; risk-aware sizing; point-in-time backtests; MCP server.<br>筛股、扫股、选股；风控仓位；时点回测；MCP 服务器。 | [risk-aware-trading-agents](https://github.com/jackson-cmd/risk-aware-trading-agents) (MIT) |
-| **[ai-stock-screener](https://github.com/yyexee/ai-stock-screener)** | YAML factor strategies, 5 US strategies, daily picks site.<br>YAML 因子策略，5 个美股策略，每日选股站点。 | [alphasift](https://github.com/ZhuLinsen/alphasift) (Apache-2.0) |
+| Project · 项目 | What it does · 能做什么 |
+| --- | --- |
+| **[ai-trading-agent](https://github.com/zeeekh35k/ai-trading-agent)** | Screen, scan and pick US stocks; risk-aware sizing; point-in-time backtests; MCP server.<br>筛股、扫股、选股；风控仓位；时点回测；MCP 服务器。 |
 
 ### Try it · 试一下
 
@@ -31,9 +30,9 @@ ait screen --universe megacap --preset momentum -n 10
 
 ### Upstream · 上游归属
 
-Every project here is a derivative of an MIT or Apache-2.0 licensed original. The original repository is linked in the table above and in each project's `NOTICE` file, together with the full modification list. Upstream copyright stays with the upstream authors.
+This project is a derivative of an MIT licensed original. The original repository and the full modification list live in the project's `NOTICE` file. Upstream copyright stays with the upstream authors.
 
-本组织的每个项目都改编自 MIT 或 Apache-2.0 开源项目。原仓库链接见上表，也写在每个项目的 `NOTICE` 里，附带完整改动清单。上游版权归上游作者所有。
+本项目改编自一个 MIT 协议的开源项目。原仓库与完整改动清单见项目内的 `NOTICE` 文件。上游版权归上游作者所有。
 
 ### Notes · 说明
 
